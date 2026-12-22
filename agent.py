@@ -1,5 +1,3 @@
-### 2. `agent.py`
-```python
 import uuid
 
 try:
